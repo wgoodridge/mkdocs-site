@@ -10,9 +10,23 @@ theme:
     - navigation.top
     - search.highlight
 
+site_name: My Documentation
+
+theme:
+  name: material
+
 nav:
   - Home: index.md
-  - About: about.md
+  - Getting Started: getting-started.md
+  - Installation: installation.md
+
+  - Guides:
+      - Overview: guides/overview.md
+      - Git: guides/git.md
+      - Codex: guides/codex.md
+
+  - Reference:
+      - Commands: reference/commands.md
 
 markdown_extensions:
   - admonition
